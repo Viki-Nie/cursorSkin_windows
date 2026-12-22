@@ -13,11 +13,14 @@ taiyaki-cursors-minimal.zip
 worldCup.zip
 > 世界杯主题光标皮肤
 
+black-pink-skull-cursors.zip
+> 黑粉骷髅头主题光标皮肤
 
 # poster
 <img width="50%" alt="blueberry-poster-3x4" src="https://github.com/user-attachments/assets/ec6b06b6-3ad9-49af-8edd-befb32f4b1ec" />
 <img width="50%" alt="宣传海报" src="https://github.com/user-attachments/assets/9de82056-d67e-46ea-98ba-7e7212b76259" />
 <img width="50%" alt="taiyaki-cursor-set-poster-3x4-cn" src="https://github.com/user-attachments/assets/38842a40-d170-4658-ac10-b143a4815998" />
 <img width="50%" alt="world-cup-cursor-set-poster-3x4-cn" src="https://github.com/user-attachments/assets/76739d15-d85f-4703-9a0c-9c8af8b8b060" />
+<img width="50%" alt="black-pink-skull-cursor-set-poster-3x4-cn" src="https://github.com/user-attachments/assets/f9083a06-51f4-4b3b-bccc-e3ea13c3e8fa" />
 
 
