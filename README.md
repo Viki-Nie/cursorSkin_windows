@@ -24,3 +24,6 @@ black-pink-skull-cursors.zip
 <img width="50%" alt="black-pink-skull-cursor-set-poster-3x4-cn" src="https://github.com/user-attachments/assets/f9083a06-51f4-4b3b-bccc-e3ea13c3e8fa" />
 
 
+# 使用方式：
+1、找到对应的zip下载并解压
+2、点击文件包里的install.bat运行
